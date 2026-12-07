@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Institut Horizon — Présentation</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; line-height: 1.6; color: #1f2937; background: #f8fafc; }
+  section { padding: 50px 20px; max-width: 1000px; margin: auto; }
+  h1, h2 { color: #14304f; }
+  h2 { margin-bottom: 20px; border-bottom: 3px solid #e67e22; display: inline-block; }
+
+  /* Navigation (Flexbox) */
+  header { background: #14304f; position: sticky; top: 0; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; max-width: 1000px; margin: auto; }
+  .brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: bold; }
+  .brand img { width: 40px; height: 40px; }
+  nav ul { list-style: none; display: flex; gap: 20px; }
+  nav a { color: #fff; text-decoration: none; }
+  nav a:hover { color: #e67e22; }
+
+  /* Accueil */
+  #accueil { text-align: center; background: #e8eef5; max-width: none; }
+  #accueil img.logo { width: 110px; height: 110px; }
+  #accueil p { max-width: 600px; margin: 15px auto; }
+  .btn { display: inline-block; background: #e67e22; color: #fff; padding: 10px 24px; border: none; border-radius: 6px; text-decoration: none; cursor: pointer; font-size: 1rem; }
+
+  /* Cartes des filières (Flexbox) */
+  .cartes { display: flex; flex-wrap: wrap; gap: 20px; }
+  .carte { flex: 1 1 220px; background: #fff; padding: 20px; border-radius: 8px; border-top: 4px solid #e67e22; box-shadow: 0 2px 6px rgba(0,0,0,.1); }
+  .carte h3 { color: #14304f; margin-bottom: 8px; }
+  .carte p { margin-bottom: 8px; }
+
+  /* Vie de l'école */
+  .galerie { display: flex; flex-wrap: wrap; gap: 15px; margin-top: 20px; }
+  .galerie div { flex: 1 1 250px; }
+  .galerie img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px; background: #cbd5e1; }
+
+  /* Tableau */
+  table { width: 100%; border-collapse: collapse; background: #fff; }
+  th, td { border: 1px solid #cbd5e1; padding: 10px; text-align: left; }
+  th { background: #14304f; color: #fff; }
+
+  /* Formulaire */
+  form { display: flex; flex-direction: column; gap: 12px; max-width: 600px; }
+  label { font-weight: bold; }
+  input, textarea { padding: 10px; border: 1px solid #94a3b8; border-radius: 6px; font-family: inherit; font-size: 1rem; }
+
+  footer { background: #14304f; color: #fff; text-align: center; padding: 15px; }
+
+  /* Media query à 600 px */
+  @media (max-width: 600px) {
+    nav { flex-direction: column; gap: 10px; }
+    nav ul { flex-direction: column; align-items: center; gap: 8px; }
+    .cartes { flex-direction: column; }
+    section { padding: 30px 15px; }
+    th, td { padding: 6px; font-size: .9rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="brand">
+      <img src="images/logo (1).jfif" alt="Logo de l'Institut Horizon">
+      <span>Institut Horizon</span>
+    </div>
+    <ul>
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#presentation">Présentation</a></li>
+      <li><a href="#formations">Formations</a></li>
+      <li><a href="#vie">Vie de l'école</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="accueil">
+  <img class="logo" src="images/logo (1).jfif" alt="Logo de l'Institut Horizon">
+  <h1>Institut Horizon</h1>
+  <p>Une école supérieure qui forme les professionnels de demain : informatique, gestion, communication et électronique.</p>
+  <a class="btn" href="#formations">Découvrir nos formations</a>
+</section>
+
+<section id="presentation">
+  <h2>Présentation</h2>
+  <p>Fondé en 2010 à Abidjan, l'Institut Horizon accompagne plus de 1 500 étudiants chaque année. Notre approche mêle cours théoriques, projets concrets et stages en entreprise pour garantir une insertion professionnelle rapide.</p>
+</section>
+
+<section id="formations">
+  <h2>Nos formations</h2>
+  <div class="cartes">
+    <div class="carte">
+      <h3>Développement web</h3>
+      <p>Apprentissage de HTML, CSS, JavaScript et des bases de données.</p>
+      <p><strong>Accès :</strong> Baccalauréat toutes séries, test de logique.</p>
+    </div>
+    <div class="carte">
+      <h3>Réseaux &amp; Télécoms</h3>
+      <p>Installation, administration et sécurité des réseaux informatiques.</p>
+      <p><strong>Accès :</strong> Baccalauréat scientifique ou technique.</p>
+    </div>
+    <div class="carte">
+      <h3>Gestion &amp; Comptabilité</h3>
+      <p>Comptabilité, finance d'entreprise, fiscalité et gestion de projet.</p>
+      <p><strong>Accès :</strong> Baccalauréat toutes séries, entretien.</p>
+    </div>
+    <div class="carte">
+      <h3>Communication digitale</h3>
+      <p>Marketing numérique, réseaux sociaux, création de contenus.</p>
+      <p><strong>Accès :</strong> Baccalauréat, dossier de candidature.</p>
+    </div>
+  </div>
+</section>
+
+<section id="vie">
+  <h2>Vie de l'école</h2>
+  <p>Bibliothèque, salles informatiques, terrains de sport et clubs étudiants : un cadre pensé pour réussir et s'épanouir.</p>
+  <div class="galerie">
+    <div><img src="images/bibliothèque.jfif" alt="Étudiants dans la bibliothèque"></div>
+    <div><img src="images/salle informatique.jfif" alt="Salle informatique équipée"></div>
+    <div><img src="images/campus.jfif" alt="Campus et espaces extérieurs"></div>
+  </div>
+</section>
+
+<section id="horaires">
+  <h2>Horaires et inscriptions</h2>
+  <table>
+    <tr>
+      <th>Période</th>
+      <th>Événement</th>
+      <th>Horaires</th>
+    </tr>
+    <tr>
+      <td>Juin – Juillet</td>
+      <td>Dépôt des dossiers</td>
+      <td>Lun–Ven, 8h – 16h</td>
+    </tr>
+    <tr>
+      <td>Août</td>
+      <td>Tests et entretiens</td>
+      <td>Lun–Sam, 9h – 15h</td>
+    </tr>
+    <tr>
+      <td>Septembre</td>
+      <td>Inscriptions définitives</td>
+      <td>Lun–Ven, 8h – 17h</td>
+    </tr>
+    <tr>
+      <td>Octobre</td>
+      <td>Rentrée des cours</td>
+      <td>Lun–Ven, 8h – 18h</td>
+    </tr>
+  </table>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <form action="#" method="post">
+    <label for="nom">Nom</label>
+    <input type="text" id="nom" name="nom" required>
+
+    <label for="email">Adresse e-mail</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="sujet">Sujet</label>
+    <input type="text" id="sujet" name="sujet" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button class="btn" type="submit">Envoyer</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Institut Horizon — Abidjan, Côte d'Ivoire</p>
+</footer>
+
+</body>
+</html>
