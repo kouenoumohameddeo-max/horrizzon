@@ -1,0 +1,14 @@
+# Plain static HTML site: no framework, no package manager, no dependencies.
+# The page is not named index.html and it references its pictures under
+# images/, while the files sit at the repository root. The build command
+# assembles a "dist" folder with the page as index.html and the pictures
+# in dist/images/, so the site works without touching the source files.
+[build]
+  command = "rm -rf dist && mkdir -p dist/images && cp ./*.jfif dist/images/ && cp ./*.html dist/index.html"
+  publish = "dist"
+
+# .jfif is JPEG; serve it with the right content type.
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Content-Type = "image/jpeg"
